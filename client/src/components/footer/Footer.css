@@ -1,0 +1,116 @@
+.footer {
+  background: linear-gradient(180deg, #0b0015, #000);
+  color: #fff;
+  padding: 60px 40px 20px;
+  margin-top: 80px;
+}
+
+/* =============================
+   CONTAINER
+============================= */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* =============================
+   BRAND
+============================= */
+.footer-logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: #c084fc;
+}
+
+.footer-text {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+/* =============================
+   HEADINGS
+============================= */
+.footer-col h3 {
+  margin-bottom: 14px;
+  font-size: 16px;
+  color: #ffffff;
+}
+
+/* =============================
+   SOCIAL
+============================= */
+.social-links {
+  display: flex;
+  gap: 18px;
+}
+
+.social-links a {
+  font-size: 22px;
+  color: #c084fc;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #ffffff;
+  transform: translateY(-4px);
+}
+
+/* =============================
+   CONTACT
+============================= */
+.footer-col p {
+  font-size: 14px;
+  color: #ccc;
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* =============================
+   MAP
+============================= */
+.footer-map {
+  width: 100%;
+  max-width: 180px;
+  border-radius: 12px;
+  opacity: 0.85;
+  filter: grayscale(30%);
+}
+
+/* =============================
+   BOTTOM
+============================= */
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 13px;
+  color: #888;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  padding-top: 16px;
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .social-links {
+    justify-content: center;
+  }
+}

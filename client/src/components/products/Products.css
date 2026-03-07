@@ -1,0 +1,137 @@
+.at-title {
+    text-align: center;
+    color: white;
+  font-size: 30px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.at-title::after{
+    content: "";
+  width: 90px;
+  height: 3px;
+ background: linear-gradient(90deg, #7f00ff, #b266ff);
+  display: block;
+  margin: 12px auto 0;
+  border-radius: 10px;
+}
+/* GRID */
+.cards-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 45px;
+  padding: 0 70px;
+}
+
+/* CARD */
+.cyber-card {
+  position: relative;
+  height: 420px;
+  border-radius: 26px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 0 30px rgba(178, 102, 255, 0.25); /* purple glow */
+}
+
+/* FULL IMAGE */
+.cyber-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* SMALL FLOATING BUTTON */
+.cyber-toggle-btn {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7f00ff, #b266ff); /* purple */
+  border: none;
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  box-shadow: 0 0 16px rgba(178, 102, 255, 0.6);
+  z-index: 10;
+}
+
+/* GLASS DETAILS PANEL */
+.cyber-details {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(40, 0, 80, 0.45),
+    rgba(0, 0, 0, 0.95)
+  );
+  backdrop-filter: blur(18px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transform: scale(1.1);
+  transition: 0.45s ease;
+}
+
+.cyber-details.active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* TEXT */
+.cyber-details h3 {
+  color: #d1a3ff; /* light purple */
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.cyber-details p {
+  color: #eaeaea;
+  font-size: 1.2rem;
+  margin-bottom: 22px;
+}
+
+/* ADD TO CART */
+.cyber-cart-btn {
+  padding: 12px 34px;
+  border-radius: 40px;
+  background: transparent;
+  border: 2px solid #b266ff;
+  color: #b266ff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.cyber-cart-btn:hover {
+  background: linear-gradient(135deg, #7f00ff, #b266ff);
+  color: white;
+  box-shadow: 0 0 20px rgba(178, 102, 255, 0.7);
+}
+
+/* VIEW MORE */
+.more-btn-container {
+  margin-top: 60px;
+  text-align: center;
+}
+
+.futuristic-btn {
+  padding: 15px 42px;
+  border-radius: 45px;
+  font-size: 1.1rem;
+  background: linear-gradient(90deg, #7f00ff, #b266ff);
+  color: white;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 2px;
+  box-shadow: 0 0 28px rgba(178, 102, 255, 0.6);
+}
+
+.futuristic-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+}

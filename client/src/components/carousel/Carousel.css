@@ -1,0 +1,349 @@
+/* ================= BASIC ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #000000;
+  font-family: Arial, sans-serif;
+  color: #ffffff;
+}
+
+/* ================= PAGE ================= */
+.page-wrapper {
+  display: flex;
+  gap: 24px;
+  padding: 30px;
+  max-width: 1400px;
+  margin: auto;
+  background: #000000;
+}
+
+/* ================= HERO SLIDER ================= */
+.hero-slider {
+  width: 75%;
+  height: 460px;
+  overflow-x: auto;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #140a2e, #0b0614);
+  position: relative; /* 🔥 added */
+}
+
+.hero-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.hero-track {
+  display: flex;
+  height: 100%;
+}
+
+.hero-slide {
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  color: #ffffff;
+  position: relative; /* 🔥 added */
+}
+
+.hero-text {
+  width: 50%;
+}
+
+.hero-text h1 {
+  color: #e9d5ff;
+}
+
+.hero-text p {
+  color: #c4b5fd;
+}
+
+.hero-slide img {
+  width: 50%;
+  height: 100%;
+  object-fit: contain;
+
+  /* 🔥 REAL LIFE EDITS (ADDED) */
+  transform: scale(1.15);
+  filter: drop-shadow(0 35px 70px rgba(0, 0, 0, 0.9));
+  transition: transform 0.5s ease;
+}
+
+/* 🔥 hover realism */
+.hero-slide:hover img {
+  transform: scale(1.25) translateY(-8px);
+}
+
+/* 🔥 glow behind image */
+.hero-slide::after {
+  content: "";
+  position: absolute;
+  right: 6%;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 320px;
+  height: 320px;
+  background: radial-gradient(
+    circle,
+    rgba(147, 51, 234, 0.35),
+    transparent 70%
+  );
+  filter: blur(80px);
+  z-index: 0;
+}
+
+/* ================= BUTTONS ================= */
+.btns {
+  margin-top: 20px;
+}
+
+button {
+  font-family: inherit;
+  outline: none;
+}
+
+/* ================= PRIMARY BUTTON ================= */
+.primary {
+  background: linear-gradient(135deg, #7c3aed, #9333ea);
+  color: #ffffff;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  transition: all 0.35s ease;
+  box-shadow:
+    0 10px 25px rgba(124, 58, 237, 0.45),
+    0 0 20px rgba(124, 58, 237, 0.25);
+}
+
+.primary:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow:
+    0 15px 35px rgba(124, 58, 237, 0.6),
+    0 0 30px rgba(147, 51, 234, 0.45);
+}
+
+.primary:active {
+  transform: scale(0.96);
+}
+
+/* ================= SECONDARY BUTTON ================= */
+.secondary {
+  margin-left: 12px;
+  padding: 12px 26px;
+  border-radius: 30px;
+  background: transparent;
+  border: 1.5px solid #a78bfa;
+  color: #e9d5ff;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 500;
+  transition: all 0.35s ease;
+}
+
+.secondary:hover {
+  background: rgba(168, 85, 247, 0.12);
+  box-shadow: 0 0 20px rgba(168, 85, 247, 0.45);
+  transform: translateY(-2px);
+}
+
+.secondary:active {
+  transform: scale(0.95);
+}
+
+/* ================= BUY NOW BUTTON ================= */
+.best-card button {
+  margin-top: 12px;
+  background: linear-gradient(135deg, #9333ea, #7c3aed);
+  border: none;
+  padding: 12px 18px;
+  border-radius: 25px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  box-shadow:
+    0 8px 20px rgba(124, 58, 237, 0.45),
+    0 0 15px rgba(147, 51, 234, 0.35);
+}
+
+.best-card button:hover {
+  transform: translateY(-3px) scale(1.05);
+  letter-spacing: 0.6px;
+  box-shadow:
+    0 15px 35px rgba(124, 58, 237, 0.7),
+    0 0 30px rgba(147, 51, 234, 0.6);
+}
+
+.best-card button:active {
+  transform: scale(0.94);
+}
+
+.best-card button::after {
+  content: " →";
+}
+
+/* ================= BEST SELLER SLIDER ================= */
+.best-slider {
+  width: 25%;
+  height: 460px;
+  overflow-x: auto;
+  perspective: 1000px;
+  position: relative;
+}
+
+.best-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.best-track {
+  display: flex;
+  height: 100%;
+}
+
+/* ================= 3D BEST CARD ================= */
+.best-card {
+  min-width: 100%;
+  height: 100%;
+  border-radius: 20px;
+  padding: 20px;
+  color: white;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  object-fit: cover;
+
+  background-image: url("https://tse4.mm.bing.net/th/id/OIP.HZLAnVcwJk9pkT9rQXeJzAHaKQ?pid=Api&P=0&h=220");
+  background-size: cover;
+  background-position: center;
+
+  border: 1px solid rgba(168, 85, 247, 0.4);
+  box-shadow:
+    0 15px 30px rgba(0, 0, 0, 0.7),
+    0 0 15px rgba(124, 58, 237, 0.3);
+}
+
+.best-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 20px;
+  z-index: 0;
+}
+
+.best-card * {
+  position: relative;
+  z-index: 1;
+}
+
+.best-card:hover {
+  transform: translateZ(40px);
+}
+
+.best-card img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  filter: drop-shadow(0 25px 45px rgba(0, 0, 0, 0.85));
+}
+
+.best-card p {
+  color: #ddd6fe;
+}
+/* ================= HERO RIGHT ARROW ================= */
+.hero-right-arrow {
+  position: absolute;
+  right: 16px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #000000;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 22px;
+  font-weight: bold;
+  box-shadow:
+    0 0 18px rgba(0, 0, 0, 0.9),
+    0 0 25px rgba(147, 51, 234, 0.6);
+  transition: all 0.3s ease;
+  z-index: 20;
+}
+
+/* hover effect */
+.hero-right-arrow:hover {
+  transform: translateY(-50%) scale(1.15);
+  box-shadow:
+    0 0 30px rgba(0, 0, 0, 1),
+    0 0 40px rgba(147, 51, 234, 0.8);
+}
+
+/* ================= RIGHT ARROW ================= */
+.best-right-arrow {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #000000;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.9);
+  transition: all 0.3s ease;
+  z-index: 10;
+}
+
+.best-right-arrow:hover {
+  background: #111111;
+  box-shadow:
+    0 0 20px rgba(0, 0, 0, 1),
+    0 0 25px rgba(147, 51, 234, 0.6);
+  transform: translateY(-50%) scale(1.1);
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+  .page-wrapper {
+    flex-direction: column;
+  }
+
+  .hero-slider,
+  .best-slider {
+    width: 100%;
+    height: auto;
+  }
+
+  .hero-slide {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-slide img,
+  .hero-text {
+    width: 100%;
+  }
+
+  .best-card {
+    transform: scale(1);
+  }
+}

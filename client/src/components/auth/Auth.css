@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.auth-wrapper {
+  height: 100vh;
+  background: radial-gradient(circle at top, #222, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* =============================
+   AUTH CARD (PURPLE × BLACK)
+============================= */
+.auth-card {
+  width: 420px;
+  padding: 30px;
+  
+
+  /* UPDATED THEME */
+  background: linear-gradient(145deg, #0b0014, #1a0033);
+
+  border-radius: 18px;
+  border: 1px solid rgba(138, 43, 226, 0.45);
+
+  box-shadow:
+    0 0 30px rgba(138, 43, 226, 0.35),
+    inset 0 0 20px rgba(0, 0, 0, 0.6);
+
+  color: white;
+  animation: fadeIn 0.5s ease;
+}
+
+/* =============================
+   HEADING
+============================= */
+.auth-card h2 {
+  text-align: center;
+  color: #b266ff; /* UPDATED */
+  margin-bottom: 20px;
+}
+
+/* =============================
+   INPUTS
+============================= */
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #3a1a5e; /* UPDATED */
+  background: #0b0014; /* UPDATED */
+  color: white;
+}
+
+.auth-card input:focus {
+  border-color: #b266ff; /* UPDATED */
+  box-shadow: 0 0 8px rgba(178, 102, 255, 0.6); /* UPDATED */
+  outline: none;
+}
+
+/* =============================
+   PASSWORD ICON
+============================= */
+.password-box {
+  position: relative;
+}
+
+.password-box span {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  cursor: pointer;
+  color: #caa8ff; /* UPDATED */
+}
+
+/* =============================
+   BUTTONS
+============================= */
+.primary-btn {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #7f00ff, #b266ff); /* UPDATED */
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  margin-top: 10px;
+  box-shadow: 0 0 14px rgba(178, 102, 255, 0.6); /* UPDATED */
+}
+
+.secondary-btn {
+  width: 100%;
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #5c2a91; /* UPDATED */
+  border-radius: 12px;
+  color: #d6b3ff; /* UPDATED */
+  cursor: pointer;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* =============================
+   TOGGLE TEXT
+============================= */
+.toggle-text {
+  margin-top: 20px;
+  text-align: center;
+  color: #aaa;
+}
+
+.toggle-text span {
+  color: #b266ff; /* UPDATED */
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* =============================
+   ERROR TEXT
+============================= */
+.error-text {
+  color: #ff4d4f;
+  font-size: 12px;
+  margin-top: -8px;
+  margin-bottom: 10px;
+}
+
+/* =============================
+   AVATAR UPLOAD
+============================= */
+.avatar-dropzone {
+  border: 2px dashed #7f00ff; /* UPDATED */
+  padding: 20px;
+  text-align: center;
+  cursor: pointer;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.avatar-dropzone p {
+  font-size: 14px;
+  color: #caa8ff; /* UPDATED */
+}
+
+.avatar-preview {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* =============================
+   ANIMATION
+============================= */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

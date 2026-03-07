@@ -1,0 +1,146 @@
+/* =============================
+   PAGE
+============================= */
+.orders-page {
+  min-height: 100vh;
+  background: #000; /* PURE BLACK */
+  padding: 50px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+/* =============================
+   CONTAINER
+============================= */
+.orders-container {
+  width: 100%;
+  max-width: 900px;
+}
+
+/* =============================
+   TITLE
+============================= */
+.orders-title {
+  color: #fff;
+  font-size: 28px;
+  text-align: center;
+  font-weight: 700;
+}
+
+.orders-divider {
+  width: 90px;
+  height: 3px;
+  background: linear-gradient(to right, #000, #6a0dad, #000);
+  margin: 14px auto 40px;
+}
+
+/* =============================
+   ORDER CARD (GRADIENT)
+============================= */
+.order-card {
+  background: linear-gradient(
+    135deg,
+    #ffffff 0%,
+    #f1e6ff 45%,
+    #6a0dad 100%
+  );
+  border-radius: 20px;
+  padding: 26px;
+  margin-bottom: 28px;
+
+  box-shadow: 0 20px 55px rgba(106, 13, 173, 0.6);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.order-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 30px 70px rgba(106, 13, 173, 0.75);
+}
+
+/* =============================
+   ROW
+============================= */
+.order-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.label {
+  color: #3a3a3a;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.value {
+  color: #000;
+  font-weight: 600;
+}
+
+/* =============================
+   STATUS
+============================= */
+.status {
+  font-size: 13px;
+  padding: 6px 16px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+/* CONFIRMED */
+.status.confirmed {
+  background: rgba(106, 13, 173, 0.15);
+  color: #6a0dad;
+  border: 1px solid #6a0dad;
+}
+
+/* SHIPPED */
+.status.shipped {
+  background: rgba(0, 180, 120, 0.15);
+  color: #00b478;
+  border: 1px solid #00b478;
+}
+
+/* =============================
+   BUTTON
+============================= */
+.order-btn {
+  margin-top: 18px;
+  width: 100%;
+  padding: 13px;
+  border-radius: 999px;
+
+  background: transparent;
+  color: #6a0dad;
+  border: 2px solid #6a0dad;
+
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.order-btn:hover {
+  background: linear-gradient(135deg, #6a0dad, #000);
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+/* =============================
+   EMPTY STATE
+============================= */
+.empty-orders {
+  color: #aaa;
+  text-align: center;
+  margin-top: 40px;
+  font-size: 15px;
+}
+
+/* =============================
+   RESPONSIVE
+============================= */
+@media (max-width: 600px) {
+  .order-row {
+    flex-direction: column;
+    gap: 6px;
+  }
+}
